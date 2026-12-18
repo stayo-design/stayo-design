@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="Stayo — websites people stay on" width="100%">
+  <img src="assets/banner.png?v=2" alt="Stayo — websites people stay on" width="100%">
 </p>
 
 <h3 align="center">Web studio · Веб-студия</h3>
