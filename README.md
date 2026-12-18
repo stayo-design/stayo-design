@@ -1,33 +1,33 @@
 <p align="center">
-  <img src="assets/banner.png" alt="ukandu — you can do" width="100%">
+  <img src="assets/banner.png" alt="Stayo — websites people stay on" width="100%">
 </p>
 
-<h3 align="center">Websites & AI bots for small business · Сайты и AI-боты для бизнеса</h3>
-<p align="center"><b>You can do — we build it.</b></p>
+<h3 align="center">Web studio · Веб-студия</h3>
+<p align="center"><b>Websites people stay on.</b><br>Сайты, на которых задерживаются.</p>
 
 ---
 
-### ✦ What we do · Что делаем
+### What we do · Что делаем
 
-| | Service | Услуга |
-|---|---|---|
-| 🌐 | **Websites, turnkey** — landing pages & business sites that bring leads | **Сайты под ключ** — лендинги и сайты, которые приносят заявки |
-| 🤖 | **AI chatbots** — answer clients 24/7, book appointments | **AI-боты** — отвечают клиентам 24/7, записывают |
-| ⚡ | **Automation** — leads go straight to your Telegram & sheets | **Автоматизация** — заявки сразу в Telegram и таблицу |
+| Service | Услуга |
+|---|---|
+| **Landing pages** — one page that turns visitors into clients | **Лендинги** — одна страница, которая превращает посетителей в клиентов |
+| **Turnkey websites** — from idea to launch | **Сайты под ключ** — от идеи до запуска |
+| **Web design** — a look people remember | **Веб-дизайн** — облик, который запоминается |
 
-### ✦ How we work · Как работаем
+### How we work · Как работаем
 
-`01 Call` → `02 Design` → `03 Build` → `04 Launch`
+**Design → Code → Launch** — and we stay in touch.
+**Дизайн → Код → Запуск** — и всё время на связи.
 
-### ✦ Work · Работы
+### Work · Работы
 
-🚧 Portfolio is coming soon — new projects land here.
-Портфолио в процессе — новые работы будут появляться здесь.
+Cases loading — first projects are on the way.
+Кейсы в процессе — первые проекты скоро появятся здесь.
 
-### ✦ Contact · Связаться
+### Contact · Связаться
 
-[![Instagram](https://img.shields.io/badge/Instagram-@ukandu.studio-F4FF00?style=for-the-badge&logo=instagram&logoColor=0A0A0A&labelColor=0A0A0A)](https://www.instagram.com/ukandu.studio/)
-[![TikTok](https://img.shields.io/badge/TikTok-@ukandu.studio-F4FF00?style=for-the-badge&logo=tiktok&logoColor=0A0A0A&labelColor=0A0A0A)](https://www.tiktok.com/@ukandu.studio)
-[![Email](https://img.shields.io/badge/Email-ukandu.studio@gmail.com-F4FF00?style=for-the-badge&logo=gmail&logoColor=0A0A0A&labelColor=0A0A0A)](mailto:ukandu.studio@gmail.com)
+[![Instagram](https://img.shields.io/badge/Instagram-@stayo.design-FFD400?style=for-the-badge&logo=instagram&logoColor=FFD400&labelColor=111111)](https://www.instagram.com/stayo.design/)
+[![Telegram](https://img.shields.io/badge/Telegram-stayo__design-FFD400?style=for-the-badge&logo=telegram&logoColor=FFD400&labelColor=111111)](https://t.me/stayo_design)
 
-<p align="center"><sub>📍 Portugal · ukandu studio</sub></p>
+<p align="center"><sub>Stayo Design</sub></p>
